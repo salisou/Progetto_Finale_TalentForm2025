@@ -1,0 +1,130 @@
+.swagger-ui .topbar {
+    background-color: #0d6efd !important;
+    border-radius: 0 0 10px 10px;
+}
+
+    .swagger-ui .topbar a span {
+        color: #fff !important;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+.swagger-ui .info h2 {
+    color: #0d6efd !important;
+}
+
+.swagger-ui .opblock-summary-method {
+    border-radius: 6px;
+    text-transform: uppercase;
+}
+
+.swagger-ui .opblock-tag {
+    font-size: 1.1rem;
+    color: #0d6efd;
+    font-weight: 600;
+}
+
+.swagger-ui .btn.authorize {
+    background-color: #198754 !important;
+    color: #fff !important;
+    border-radius: 6px;
+}
+
+.swagger-ui .btn.execute {
+    background-color: #0d6efd !important;
+    border-radius: 6px;
+}
+
+.swagger-ui .opblock-summary {
+    border-radius: 8px;
+}
+
+.swagger-ui .model-title {
+    color: #0d6efd !important;
+    font-weight: 600;
+}
+
+/* --- FormaTemp Swagger UI Modern Style --- */
+
+body {
+    background: linear-gradient(135deg, #007bff 0%, #00c9a7 100%);
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: #333;
+}
+
+.topbar {
+    background: rgba(255, 255, 255, 0.15) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 10px 20px !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    .topbar img {
+        height: 40px;
+        margin-right: 15px;
+    }
+
+    .topbar a span {
+        color: #fff !important;
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+
+.swagger-ui .info {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+    .swagger-ui .info h2, .swagger-ui .info hgroup.main a {
+        color: #007bff !important;
+        font-weight: 700;
+    }
+
+.swagger-ui .btn {
+    border-radius: 25px !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.swagger-ui .opblock-summary-method {
+    border-radius: 25px;
+    padding: 6px 10px;
+}
+
+.swagger-ui .opblock-tag-section {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 16px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+.swagger-ui .model-title {
+    color: #007bff;
+    font-weight: 600;
+}
+
+.swagger-ui .btn.execute {
+    background: #00c9a7 !important;
+    border: none;
+    color: white !important;
+}
+
+.swagger-ui .btn.authorize {
+    background-color: #007bff !important;
+    color: #fff !important;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
